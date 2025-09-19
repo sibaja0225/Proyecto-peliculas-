@@ -1,0 +1,20 @@
+body { font-family: Arial; text-align: center; }
+
+.carousel {
+  position: relative;
+  width: 400px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel-track { display: flex; transition: transform 0.5s ease-in-out; }
+
+.carousel-track img { width: 400px; height: 250px; object-fit: cover; }
+
+.prev, .next {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(0,0,0,0.5); color: white; border: none; padding: 10px; cursor: pointer;
+}
+.prev { left: 10px; }
+.next { right: 10px; }

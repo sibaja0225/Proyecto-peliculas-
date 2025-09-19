@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de Películas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gestor de Películas</h1>
+
+  <section id="login-register">
+    <h2>Registro / Login</h2>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button id="btn-register">Registrar</button>
+    <button id="btn-login">Login</button>
+  </section>
+
+  <section id="crear-pelicula">
+    <h2>Agregar Película</h2>
+    <input type="text" id="titulo" placeholder="Título">
+    <input type="text" id="descripcion" placeholder="Descripción">
+    <input type="file" id="imagen">
+    <button id="btn-crear">Guardar</button>
+  </section>
+
+  <!-- Carrusel -->
+  <div class="carousel">
+    <button class="prev">⟨</button>
+    <div class="carousel-track"></div>
+    <button class="next">⟩</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
